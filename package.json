@@ -11,6 +11,7 @@
     "node": ">=22.13.0"
   },
   "dependencies": {
+    "@vercel/speed-insights": "^2.1.1",
     "bcryptjs": "^3.0.3",
     "connect-pg-simple": "^10.0.0",
     "express": "^5.2.1",
